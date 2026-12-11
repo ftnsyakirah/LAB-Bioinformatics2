@@ -27,6 +27,10 @@ from Bio import SeqIO
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
 from scipy.stats import spearmanr
 
+# NOTE: Biopython is used ONLY by Lab 1 (retrieval + basic analysis).
+# The alignment algorithms (Lab 2 and Assignment 1) are written from scratch.
+
+
 # #####################################################################
 #                              LAB 1 + LAB 2
 # #####################################################################
@@ -957,6 +961,17 @@ div[class*="st-key-go"] button p {{ font-size: 1.1rem; }}
 
 /* dataframe + alerts */
 div[data-testid="stAlert"] {{ border-radius: 14px; }}
+
+/* keep Streamlit's icon font (the Fredoka rule above would turn icons into text) */
+span[data-testid="stIconMaterial"], .material-icons, .material-symbols-rounded {{
+  font-family: 'Material Symbols Rounded', 'Material Icons' !important;
+}}
+
+/* skipped-partners expander */
+div[data-testid="stExpander"] details {{
+  border: 2px solid {BLUSH}; border-radius: 14px; background: #fff;
+}}
+div[data-testid="stExpander"] summary p {{ font-size: 1rem; font-weight: 500; color: {BERRY}; }}
 </style>
 """
 
